@@ -1,0 +1,92 @@
+.navbar {
+  margin: 10px;
+  width: 10px;
+    display: flex;
+      justify-content: space-between;
+      padding: 10px 10px;
+      border: 1px;
+      
+  
+    }
+
+
+    .img{
+      border-radius: 15px;
+    }
+
+#newsletter{
+  width: 180px;
+  margin: 10px;
+  border: 1px solid black;
+  border-radius: 15px;
+  background-color: paleturquoise;
+  padding: 10px 10px;
+  box-sizing: border-box;
+}
+
+.box{
+  margin: 10px;
+  border: 1px solid;
+  border-radius: 10px;
+  padding: 10px 10px;
+}
+
+.box1{
+  margin: 10px;
+  border: 1px solid;
+  border-radius: 10px;
+  padding: 10px 10px;
+}
+
+
+.box2{
+  margin: 10px;
+  border: 1px solid;
+  padding: 20px;
+  border-radius: 10px; 
+  display: flex; 
+}
+
+.name{
+  margin: 5px;
+  border: 1px solid;
+  border-radius: 5px;
+  width: 120px;
+  display: flex;
+  padding: 20px;
+}
+
+
+.idea{
+  padding: 300px 300px;
+  margin: 5px;
+  border: 1px solid;
+  border-radius: 5px;
+  width: 150px;
+  display: flex;
+  
+
+
+}
+
+
+.meet{
+  margin: 5px;
+  border: 1px solid;
+  border-radius: 3px;
+  width: 150px;
+  background-color: aqua;
+}
+
+
+.intro{
+  display: inline-flex;
+  padding: 20px 20px 20px 20px;
+  background-color: aqua;
+  margin: 5px;
+  border: 1px solid;
+  border-radius: 3px;
+  width: 200px;
+  justify-content: center;
+
+}
